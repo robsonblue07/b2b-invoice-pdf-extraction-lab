@@ -1,0 +1,6 @@
+invoice_number,line_number,description,quantity,unit_price,line_total,currency,source_file
+INV-2026-0001,1,Industrial Sensor Module,2,125.00,250.00,USD,01_valid_standard_layout_a.pdf
+INV-2026-0001,2,Calibration Service,1,80.50,80.50,USD,01_valid_standard_layout_a.pdf
+EU-88421,1,Precision Gear Set,3,42.50,127.50,EUR,02_valid_multiline_layout_b.pdf
+EU-88421,2,Bearing Housing,2,18.00,36.00,EUR,02_valid_multiline_layout_b.pdf
+EU-88421,3,Lubricant Pack,5,6.40,32.00,EUR,02_valid_multiline_layout_b.pdf

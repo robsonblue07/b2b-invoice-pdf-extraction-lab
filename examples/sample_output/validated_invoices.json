@@ -1,0 +1,62 @@
+[
+  {
+    "content_sha256": "9b723d76bbaa4265e16c5ba8e59424010d772970bbdf7defde922500faaba1db",
+    "currency": "USD",
+    "discount_amount": "0.00",
+    "due_date": "2026-04-14",
+    "invoice_number": "INV-2026-0001",
+    "issue_date": "2026-03-15",
+    "line_items": [
+      {
+        "description": "Industrial Sensor Module",
+        "line_total": "250.00",
+        "quantity": "2",
+        "unit_price": "125.00"
+      },
+      {
+        "description": "Calibration Service",
+        "line_total": "80.50",
+        "quantity": "1",
+        "unit_price": "80.50"
+      }
+    ],
+    "source_file": "01_valid_standard_layout_a.pdf",
+    "subtotal": "330.50",
+    "tax_amount": "26.44",
+    "total_amount": "356.94",
+    "vendor_name": "Schubert Core Supplies LLC"
+  },
+  {
+    "content_sha256": "c64d846bbbf2460837eb98e195bb186eb624e0e1ab2c28232cf9e0eac1ccb30d",
+    "currency": "EUR",
+    "discount_amount": "10.00",
+    "due_date": "2026-04-14",
+    "invoice_number": "EU-88421",
+    "issue_date": "2026-03-15",
+    "line_items": [
+      {
+        "description": "Precision Gear Set",
+        "line_total": "127.50",
+        "quantity": "3",
+        "unit_price": "42.50"
+      },
+      {
+        "description": "Bearing Housing",
+        "line_total": "36.00",
+        "quantity": "2",
+        "unit_price": "18.00"
+      },
+      {
+        "description": "Lubricant Pack",
+        "line_total": "32.00",
+        "quantity": "5",
+        "unit_price": "6.40"
+      }
+    ],
+    "source_file": "02_valid_multiline_layout_b.pdf",
+    "subtotal": "195.50",
+    "tax_amount": "35.25",
+    "total_amount": "220.75",
+    "vendor_name": "Alpine Precision GmbH"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "duplicate_files": [
+    "03_duplicate_of_01.pdf"
+  ],
+  "duplicates_skipped": 1,
+  "quarantined_count": 3,
+  "total_files_scanned": 6,
+  "validated_count": 2
+}

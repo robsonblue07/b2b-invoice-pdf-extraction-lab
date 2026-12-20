@@ -1,0 +1,43 @@
+[
+  {
+    "content_sha256": "c7d3b692f4f0e0f6850bb17246050abb5b90c9d16c17612b9558aa9112ae468a",
+    "issues": [
+      {
+        "code": "MISSING_REQUIRED_FIELD",
+        "field": "invoice_number",
+        "message": "Required field 'invoice_number' is missing from the PDF"
+      },
+      {
+        "code": "MISSING_REQUIRED_FIELD",
+        "field": "issue_date",
+        "message": "Required field 'issue_date' is missing from the PDF"
+      }
+    ],
+    "source_file": "04_malformed_missing_fields.pdf",
+    "status": "quarantined"
+  },
+  {
+    "content_sha256": "7fd9008ff99cd31223d747a8a21d3868269dd8e5e4bf4e76d102044785eab36e",
+    "issues": [
+      {
+        "code": "ARITHMETIC_MISMATCH",
+        "field": "invoice",
+        "message": "Value error, total_amount does not reconcile with subtotal - discount_amount + tax_amount (expected=367.20, total_amount=999.99)"
+      }
+    ],
+    "source_file": "05_corrupted_math_mismatch.pdf",
+    "status": "quarantined"
+  },
+  {
+    "content_sha256": "3dfcca8018fba0c85dd457415b81d2b1e26ec67a4e097494693802533a4f2672",
+    "issues": [
+      {
+        "code": "PDF_PARSE_ERROR",
+        "field": "pdf",
+        "message": "Unable to parse PDF: PdfminerException"
+      }
+    ],
+    "source_file": "06_corrupted_binary_file.pdf",
+    "status": "quarantined"
+  }
+]

@@ -1,0 +1,3 @@
+invoice_number,vendor_name,issue_date,due_date,currency,subtotal,tax_amount,discount_amount,total_amount,line_item_count,source_file,content_sha256
+INV-2026-0001,Schubert Core Supplies LLC,2026-03-15,2026-04-14,USD,330.50,26.44,0.00,356.94,2,01_valid_standard_layout_a.pdf,9b723d76bbaa4265e16c5ba8e59424010d772970bbdf7defde922500faaba1db
+EU-88421,Alpine Precision GmbH,2026-03-15,2026-04-14,EUR,195.50,35.25,10.00,220.75,3,02_valid_multiline_layout_b.pdf,c64d846bbbf2460837eb98e195bb186eb624e0e1ab2c28232cf9e0eac1ccb30d

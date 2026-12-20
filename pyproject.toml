@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-lab"
+version = "1.0.0"
+description = "34 Core Schubert B2B invoice PDF extraction reference lab"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "pdfplumber>=0.11",
+    "reportlab>=4.2",
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[project.scripts]
+invoice-lab = "invoice_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# QuarantineReason must remain `(str, Enum)` per the lab schema contract.
+ignore = ["UP042"]
